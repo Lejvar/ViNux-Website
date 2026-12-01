@@ -1,1 +1,60 @@
-test
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b10">
+<meta name="description" content="ViNux OS. Less clutter. More gaming. An experimental Arch-based gaming Linux distribution.">
+<meta property="og:title" content="ViNux OS — Less clutter. More gaming.">
+<meta property="og:description" content="An experimental gaming Linux distribution. Designed for play.">
+<title>ViNux OS — Less clutter. More gaming.</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+<div id="scroll-line" aria-hidden="true"></div>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="ViNux home"><img src="assets/logo.svg" alt="" width="26" height="26"><strong>ViNux</strong></a>
+  <nav class="desktop-nav" aria-label="Main navigation"><a href="#experience">Experience</a><a href="#features">Features</a><a href="#about">About</a></nav>
+  <a class="nav-cta" href="#download">Get ViNux ↗</a>
+  <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden><a href="#experience">Experience</a><a href="#features">Features</a><a href="#about">About</a><a href="#download">Get ViNux</a></nav>
+<main>
+<section class="hero" id="home">
+<div class="hero-glow" aria-hidden="true"></div>
+<div class="hero-content">
+  <p class="eyebrow hero-reveal">INTRODUCING ViNux OS</p>
+  <h1 class="hero-title hero-reveal">Less clutter.<br><span>More gaming.</span></h1>
+  <p class="hero-subtitle hero-reveal">A simpler way to play on Linux.</p>
+  <div class="hero-actions hero-reveal"><a class="button primary" href="#download">Explore ViNux ↗</a><a class="text-link" href="#experience">See the experience ↓</a></div>
+</div>
+<div class="hero-stage">
+  <div class="ambient-orb orb-one" aria-hidden="true"></div><div class="ambient-orb orb-two" aria-hidden="true"></div>
+  <div class="desktop-mockup" id="desktopMockup" aria-label="Concept illustration of the ViNux desktop">
+    <div class="desktop-wallpaper"><img src="assets/logo.svg" width="92" height="92" alt=""><span>ViNux OS</span></div>
+    <div class="desktop-dock" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b><small>14:52</small></div>
+  </div>
+  <p class="mockup-caption">Concept desktop visual · Actual screenshots coming soon</p>
+</div>
+<a class="scroll-cue" href="#experience">SCROLL TO DISCOVER ↓</a>
+</section>
+<section class="chapter" id="experience">
+  <div class="chapter-inner reveal"><p class="eyebrow">A DIFFERENT KIND OF DESKTOP</p><h2>Everything you need.<br><span>Nothing you don't.</span></h2><p>An uncluttered desktop with the freedom to make it yours. Your games, your system, your rules.</p></div>
+  <div class="horizon" aria-hidden="true"></div>
+</section>
+<section class="statement">
+  <div class="reveal"><p class="eyebrow">01 / THE FOCUS</p><h2>Made for<br><span class="shimmer">the way you play.</span></h2><p>Get straight to what matters, with familiar tools ready when you are.</p></div>
+</section>
+<section class="features-section" id="features">
+  <div class="section-heading reveal"><p class="eyebrow">THOUGHTFULLY EQUIPPED</p><h2>Power, without<br>the noise.</h2><p>Everything has a purpose. Nothing is there just to take up space.</p></div>
+  <div class="features-grid">
+    <article class="feature-card card-wide reveal"><div class="feature-copy"><span class="feature-number">01</span><h3>Built around gaming.</h3><p>Steam, GameMode, and MangoHud are included in the ViNux experience.</p></div><div class="feature-art performance-art" aria-hidden="true"><div class="perf-ring"></div><div class="perf-ring ring-two"></div><div class="perf-center"><small>PLAY</small><strong>READY</strong></div></div></article>
+    <article class="feature-card reveal"><div class="feature-copy"><span class="feature-number">02</span><h3>Clean by design.</h3><p>A dark, considered KDE Plasma desktop with a subtle blue accent.</p></div><div class="feature-art clean-art" aria-hidden="true"><div class="glass-window"><div class="window-top">● ● ●</div><div class="window-line"></div><div class="window-line short"></div><div class="window-line shorter"></div></div></div></article>
+    <article class="feature-card reveal"><div class="feature-copy"><span class="feature-number">03</span><h3>Freedom underneath.</h3><p>Built on Arch Linux. Personalize, explore, and take control.</p></div><div class="feature-art control-art" aria-hidden="true"><div class="code-lines">&gt; your system<br>&gt; your choices<br>&gt; your game<span>_</span></div></div></article>
+  </div>
+</section>
+<section class="about-section" id="about"><div class="about-glow" aria-hidden="true"></div><div class="about-content reveal"><p class="eyebrow">THE IDEA</p><h2>Linux, with<br><span>less in the way.</span></h2><p>ViNux OS is an independent, experimental Linux distribution focused on a straightforward desktop and a more enjoyable gaming experience. No unnecessary complexity. Just room to play.</p><a class="text-link" href="https://github.com/Lejvar/ViNux-OS" target="_blank" rel="noopener noreferrer">Explore the project on GitHub ↗</a></div></section>
+<section class="download-section" id="download"><div class="download-content reveal"><img src="assets/logo.svg" width="64" height="64" alt=""><p class="eyebrow">ViNux OS 0.0.5</p><h2>The next step<br>starts here.</h2><p>Our first alpha release is in preparation. The development build has passed virtual machine testing; physical hardware compatibility is still being validated.</p><div class="download-actions"><span class="release-pill"><i></i> ALPHA COMING SOON</span><a class="button outline" href="https://github.com/Lejvar/ViNux-OS" target="_blank" rel="noopener noreferrer">View source on GitHub ↗</a></div></div></section>
+</main>
+<footer class="footer"><a class="footer-brand" href="#home"><img src="assets/logo.svg" width="24" height="24" alt=""> ViNux OS</a><p>Less clutter. More gaming.</p><div><a href="https://github.com/Lejvar/ViNux-OS" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://github.com/Lejvar/ViNux-Website" target="_blank" rel="noopener noreferrer">Website source</a></div><small>© 2026 ViNux OS. Independent open-source project.</small></footer>
+</body></html>
